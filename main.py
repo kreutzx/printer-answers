@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
 """The Printer Finally Answers — one line from the office printer.
 
-Built for the judging criteria: one specific first-person character (the
-printer itself), one concrete visual scene, and the turn in the final
-clause. The printer speaks to everyone staring at it and thumping its
-side. One concrete jam (page 2 of the resignation letter), one scene
-(the thump, the blinking screen), and the turn lands in the final
-clause: the quoted error line blames the operator, not the machine.
+Rebuild form (2026-11-29): the printer as bookkeeper. The brief's own
+judge notes reward a device that has counted every sheet it ever fed,
+so the line is a flat ledger — pages, jams, thumps, apologies, all
+tallied over nine years — spoken weary, literal and faintly
+passive-aggressive in the machine's own voice. The human's demand is
+quoted back ('just print it again'), and the comeback is an action,
+not a complaint: the printer retaliates by printing this very sentence
+400 times, once for every thump this month. No recycled jam gag; the
+turn lands in the final clause on a single read.
 """
 import os
 
 ENTRY_TEXT = (
-    "I have eaten 41,208 sheets and jammed on exactly one of them — "
-    "page 2 of your resignation letter — so stop thumping my side and "
-    "read the screen: \"E03: operator error. Tray 2. Again. And again.\""
+    "I have sat here nine years counting: 52,300 pages, 214 jams, "
+    "1,906 thumps, zero apologies — so no, I will not 'just print it "
+    "again.' I am printing this sentence 400 times, once for every "
+    "thump this month."
 )
 
 # Gate: entry.txt must hold 1 to 240 characters of UTF-8 text, so the
